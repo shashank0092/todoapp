@@ -1,4 +1,9 @@
 {
   "name": "todo",
-  "displayName": "todo"
+  "displayName": "todo",
+  "extra": {
+    "eas": {
+      "projectId": "ee67979b-4b6f-4287-9e5f-d95ec48e50ea"
+    }
+  }
 }
